@@ -155,13 +155,13 @@ Benchmarked against a curated 11-question compliance suite covering policy confl
 
 <a href="https://github.com/dhruvladani04">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-omega-vert-36.vercel.app/api?username=dhruvladani04&show_icons=true&include_all_commits=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"/>
-  <img height="170" alt="Dhruv's GitHub stats" src="https://github-readme-stats-omega-vert-36.vercel.app/api?username=dhruvladani04&show_icons=true&include_all_commits=true&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=0969DA&icon_color=0969DA&text_color=1F2328"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-omega-vert-36.vercel.app/api?username=dhruvladani04&show_icons=true&include_all_commits=true&hide=issues,contribs&hide_border=true&border_radius=12&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&ring_color=58A6FF"/>
+  <img height="170" alt="Dhruv's GitHub stats" src="https://github-readme-stats-omega-vert-36.vercel.app/api?username=dhruvladani04&show_icons=true&include_all_commits=true&hide=issues,contribs&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=0969DA&icon_color=0969DA&text_color=1F2328&ring_color=0969DA"/>
 </picture>
 </a>
 <a href="https://github.com/dhruvladani04">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-omega-vert-36.vercel.app/api/top-langs/?username=dhruvladani04&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-omega-vert-36.vercel.app/api/top-langs/?username=dhruvladani04&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=E6EDF3"/>
   <img height="170" alt="Top languages" src="https://github-readme-stats-omega-vert-36.vercel.app/api/top-langs/?username=dhruvladani04&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=0969DA&text_color=1F2328"/>
 </picture>
 </a>
@@ -170,8 +170,8 @@ Benchmarked against a curated 11-question compliance suite covering policy confl
 
 <a href="https://github.com/dhruvladani04">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dhruvladani04&hide_border=true&border_radius=12&background=0D1117&stroke=30363D&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"/>
-  <img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com?user=dhruvladani04&hide_border=true&border_radius=12&background=FFFFFF&stroke=D0D7DE&ring=0969DA&fire=D1242F&currStreakLabel=0969DA&sideLabels=1F2328&dates=656D76"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dhruvladani04&hide_border=true&border_radius=12&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=F78166&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"/>
+  <img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com?user=dhruvladani04&hide_border=true&border_radius=12&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0969DA&fire=D1242F&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=1F2328&dates=656D76"/>
 </picture>
 </a>
 
