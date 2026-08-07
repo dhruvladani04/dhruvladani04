@@ -144,18 +144,25 @@ Benchmarked against a curated 11-question compliance suite covering policy confl
 
 ## GitHub Activity
 
+<!--
+  Stats + top-langs are served from a self-hosted github-readme-stats instance:
+  github-readme-stats-omega-vert-36.vercel.app
+  The streak card uses the maintainer's public instance (streak-stats.demolab.com).
+  If the streak card ever stops loading, either self-host it or delete that block.
+-->
+
 <div align="center">
 
 <a href="https://github.com/dhruvladani04">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dhruvladani04&show_icons=true&include_all_commits=true&hide_border=true&border_radius=12&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"/>
-  <img height="170" alt="Dhruv's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=dhruvladani04&show_icons=true&include_all_commits=true&hide_border=true&border_radius=12&theme=default&bg_color=FFFFFF&title_color=0969DA&icon_color=0969DA&text_color=1F2328"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-omega-vert-36.vercel.app/api?username=dhruvladani04&show_icons=true&include_all_commits=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"/>
+  <img height="170" alt="Dhruv's GitHub stats" src="https://github-readme-stats-omega-vert-36.vercel.app/api?username=dhruvladani04&show_icons=true&include_all_commits=true&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=0969DA&icon_color=0969DA&text_color=1F2328"/>
 </picture>
 </a>
 <a href="https://github.com/dhruvladani04">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvladani04&layout=compact&langs_count=8&hide_border=true&border_radius=12&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvladani04&layout=compact&langs_count=8&hide_border=true&border_radius=12&theme=default&bg_color=FFFFFF&title_color=0969DA&text_color=1F2328"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-omega-vert-36.vercel.app/api/top-langs/?username=dhruvladani04&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
+  <img height="170" alt="Top languages" src="https://github-readme-stats-omega-vert-36.vercel.app/api/top-langs/?username=dhruvladani04&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=0969DA&text_color=1F2328"/>
 </picture>
 </a>
 
@@ -163,7 +170,7 @@ Benchmarked against a curated 11-question compliance suite covering policy confl
 
 <a href="https://github.com/dhruvladani04">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dhruvladani04&hide_border=true&border_radius=12&theme=tokyonight&background=0D1117&stroke=30363D&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dhruvladani04&hide_border=true&border_radius=12&background=0D1117&stroke=30363D&ring=58A6FF&fire=F78166&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"/>
   <img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com?user=dhruvladani04&hide_border=true&border_radius=12&background=FFFFFF&stroke=D0D7DE&ring=0969DA&fire=D1242F&currStreakLabel=0969DA&sideLabels=1F2328&dates=656D76"/>
 </picture>
 </a>
